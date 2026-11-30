@@ -8,7 +8,7 @@ The program reads a protein sequence (uppercase one-letter code) and prints it, 
 
 ### Hydrophobicity values
 
-The array `h[26]` has one entry for each letter A–Z, holding values on a normalized scale from 0 (most hydrophilic) to 1 (most hydrophobic). Letters that are not amino acids (B, J, O, U, X, Z) are set to 0.
+The array `h[26]` works as a lookup table  that has one entry for each letter A–Z, holding values on a normalized scale from 0 (most hydrophilic) to 1 (most hydrophobic). Letters that are not amino acids (B, J, O, U, X, Z) are set to 0.
 
 Since uppercase letters have consecutive ASCII codes (A = 65, B = 66, …), the expression `seq[i] - 'A'` gives the letter's index in the array directly (A = 0, B = 1, …, Z = 25).
 
