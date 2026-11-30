@@ -4,7 +4,7 @@ C program that detects possible transmembrane regions in protein sequences using
 
 ### Reading the sequence
 
-The program reads a protein sequence (uppercase one-letter codes) and prints it, with a symbol under each amino acid showing its category: `*` hydrophobic, `:` intermediate, `.` slightly polar, and a space for polar/charged.
+The program reads a protein sequence (uppercase one-letter code) and prints it, with a symbol under each amino acid showing its category: `*` hydrophobic, `:` intermediate, `.` slightly polar, and a space for polar/charged.
 
 ### Hydrophobicity values
 
